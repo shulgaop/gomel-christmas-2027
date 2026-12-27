@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kimi//Gomel Christmas Guide 2027//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Рождество в Гомеле — 6–7 января 2027
+X-WR-TIMEZONE:Europe/Minsk
+BEGIN:VTIMEZONE
+TZID:Europe/Minsk
+X-LIC-LOCATION:Europe/Minsk
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270106-drive-gomel@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270106T064500
+DTEND;TZID=Europe/Minsk:20270106T103000
+SUMMARY:Минск → Гомель
+DESCRIPTION:Прямой выезд к батлейке. Зимний запас времени и остановка по необходимости.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-batleika@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270106T120000
+DTEND;TZID=Europe/Minsk:20270106T133000
+SUMMARY:Батлейка в Ветковском — «Царь Ирод»
+LOCATION:Гомель\, пл. Ленина\, 4а
+DESCRIPTION:Афиша подтверждена. Начало 12:00. 13 BYN с человека. Предварительная запись обязательна: +375 232 50-96-98. Места и посещение с собакой не подтверждены. Окончание в календаре — резерв\, не опубликованное время.
+STATUS:TENTATIVE
+URL:https://ru.vetka-museum.by/novosti/batlejka-v-vetkovskom-25-12-27-12-06-01
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Батлейка через 30 минут
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-checkin@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270106T134500
+DTEND;TZID=Europe/Minsk:20270106T143000
+SUMMARY:Заселение в отель и лёгкий обед
+LOCATION:Гомель
+DESCRIPTION:Рекомендован «Замковый»\, ул. Гагарина\, 6. Номер не забронирован. Подтвердить размещение\, собаку и парковку: +375 232 75-04-60.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-vetka@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270106T151500
+DTEND;TZID=Europe/Minsk:20270106T170000
+SUMMARY:Ветковский музей старообрядчества
+LOCATION:Ветка\, Красная площадь\, 5
+DESCRIPTION:6 января музей открыт до 18:00\, вход до 17:30. Экскурсия и посещение с собакой по согласованию: +375 23 304-27-49.
+STATUS:TENTATIVE
+URL:https://ru.vetka-museum.by/vremya-raboty-i-tseny
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dinner@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270106T190000
+DTEND;TZID=Europe/Minsk:20270106T203000
+SUMMARY:Праздничный ужин
+LOCATION:Гомель
+DESCRIPTION:Le Cafe\, пр-т Ленина\, 29а\, или ужин в номере. Стол\, праздничный график и собака не подтверждены: +375 44 597-62-27.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-guide@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270107T110000
+DTEND;TZID=Europe/Minsk:20270107T133000
+SUMMARY:Индивидуальная экскурсия по Гомелю на белорусском
+LOCATION:Гомель\, Советская\, 1 (предложенная точка встречи)
+DESCRIPTION:Гид-кандидат: Вероника с Белкрая. Дата\, белорусский язык\, 2–2.5 часа\, собака и цена НЕ подтверждены. Базовый опубликованный маршрут: 1.5 часа\, 68 EUR за группу.
+STATUS:TENTATIVE
+URL:https://belkraj.by/belarus/gomel/experience/progulka-po-gorodu
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-circus@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270107T150000
+DTEND;TZID=Europe/Minsk:20270107T171500
+SUMMARY:«Королевский цирк» — сеанс 15:00
+LOCATION:Гомельский государственный цирк
+DESCRIPTION:Официальное расписание подтверждено. Билеты не куплены. Касса: +375 232 33-77-86. Продолжительность около 2 ч 15 мин с антрактом.
+STATUS:TENTATIVE
+URL:https://gomel-circus.narod.ru/a/afisha.htm
+BEGIN:VALARM
+TRIGGER:-PT45M
+ACTION:DISPLAY
+DESCRIPTION:Выход к цирку
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dinner@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270107T183000
+DTEND;TZID=Europe/Minsk:20270107T193000
+SUMMARY:Ужин или рождественский концерт — по афише
+LOCATION:Гомель
+DESCRIPTION:Концерт 2027 пока не анонсирован. ОКЦ: ул. Ланге\, 17\, касса +375 44 544-44-01. Альтернатива: ранний ужин или цирк в 18:30.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-return@gomel-guide.local
+DTSTAMP:20261227T155700Z
+DTSTART;TZID=Europe/Minsk:20270107T200000
+DTEND;TZID=Europe/Minsk:20270107T233000
+SUMMARY:Возвращение Гомель → Минск
+DESCRIPTION:Только при хорошей погоде и отдохнувшем водителе. Безопасная альтернатива — дополнительная ночь в Гомеле.
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
