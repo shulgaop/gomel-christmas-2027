@@ -376,7 +376,7 @@ document.querySelector('#offline-btn').addEventListener('click', async () => {
   }
   try {
     await navigator.serviceWorker.ready;
-    const cache = await caches.open('gomel-guide-v3');
+    const cache = await caches.open('gomel-guide-v4');
     const requests = await cache.keys();
     toast(requests.length >= 8 ? `Офлайн-копия готова: ${requests.length} файлов` : 'Копия ещё создаётся. Откройте гид с интернетом и повторите через минуту.');
   } catch {
