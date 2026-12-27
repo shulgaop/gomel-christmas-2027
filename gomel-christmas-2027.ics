@@ -1,9 +1,9 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Kimi//Gomel Christmas Guide 2027//RU
+PRODID:-//Kimi//Gomel Christmas Family Guide 2027//RU
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Рождество в Гомеле — 6–7 января 2027
+X-WR-CALNAME:Рождество в Гомеле — 6–8 января 2027
 X-WR-TIMEZONE:Europe/Minsk
 BEGIN:VTIMEZONE
 TZID:Europe/Minsk
@@ -16,105 +16,149 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20270106-drive-gomel@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270106T064500
-DTEND;TZID=Europe/Minsk:20270106T103000
-SUMMARY:Минск → Гомель
-DESCRIPTION:Прямой выезд к батлейке. Зимний запас времени и остановка по необходимости.
+UID:20270106-minsk-buda@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270106T070000
+DTEND;TZID=Europe/Minsk:20270106T100000
+SUMMARY:Минск → Буда-Кошелево
+DESCRIPTION:Выезд с запасом на зимнюю дорогу и остановку.
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270106-batleika@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270106T120000
-DTEND;TZID=Europe/Minsk:20270106T133000
-SUMMARY:Батлейка в Ветковском — «Царь Ирод»
-LOCATION:Гомель\, пл. Ленина\, 4а
-DESCRIPTION:Афиша подтверждена. Начало 12:00. 13 BYN с человека. Предварительная запись обязательна: +375 232 50-96-98. Места и посещение с собакой не подтверждены. Окончание в календаре — резерв\, не опубликованное время.
-STATUS:TENTATIVE
-URL:https://ru.vetka-museum.by/novosti/batlejka-v-vetkovskom-25-12-27-12-06-01
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:Батлейка через 30 минут
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106-checkin@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270106T134500
-DTEND;TZID=Europe/Minsk:20270106T143000
-SUMMARY:Заселение в отель и лёгкий обед
-LOCATION:Гомель
-DESCRIPTION:Рекомендован «Замковый»\, ул. Гагарина\, 6. Номер не забронирован. Подтвердить размещение\, собаку и парковку: +375 232 75-04-60.
+UID:20270106-buda@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270106T100000
+DTEND;TZID=Europe/Minsk:20270106T104500
+SUMMARY:Остановка в Буда-Кошелево
+LOCATION:Буда-Кошелево\, ул. Ломоносова\, 37
+DESCRIPTION:Свято-Николаевская церковь\, кофе и отдых. Осмотр без помехи службе.
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106-vetka@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270106T151500
-DTEND;TZID=Europe/Minsk:20270106T170000
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270106T130000
+DTEND;TZID=Europe/Minsk:20270106T143000
 SUMMARY:Ветковский музей старообрядчества
 LOCATION:Ветка\, Красная площадь\, 5
-DESCRIPTION:6 января музей открыт до 18:00\, вход до 17:30. Экскурсия и посещение с собакой по согласованию: +375 23 304-27-49.
+DESCRIPTION:6 января открыт до 18:00\, вход и касса до 17:30. Тел. +375 23 304-27-49.
 STATUS:TENTATIVE
-URL:https://ru.vetka-museum.by/vremya-raboty-i-tseny
+URL:https://ru.vetka-museum.by/novosti/kak-my-rabotaem-v-prazdnichnye-dni
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-oldbeliever@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270106T153000
+DTEND;TZID=Europe/Minsk:20270106T161500
+SUMMARY:Ильинский старообрядческий храм
+LOCATION:Гомель\, Ильинский спуск\, 1
+DESCRIPTION:Возможность осмотра согласовать. Тел. +375 232 70-35-70.
+STATUS:TENTATIVE
+URL:https://rpsc.ru/church/gomel/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-checkin@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270106T170000
+DTEND;TZID=Europe/Minsk:20270106T174500
+SUMMARY:Заселение в Гомеле — первая из двух ночей
+LOCATION:Гомель
+DESCRIPTION:Нужна бронь с 6 по 8 января. Основной вариант — Замковый\, Гагарина\, 6.
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106-dinner@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270106T190000
-DTEND;TZID=Europe/Minsk:20270106T203000
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270106T183000
+DTEND;TZID=Europe/Minsk:20270106T200000
 SUMMARY:Праздничный ужин
 LOCATION:Гомель
-DESCRIPTION:Le Cafe\, пр-т Ленина\, 29а\, или ужин в номере. Стол\, праздничный график и собака не подтверждены: +375 44 597-62-27.
+DESCRIPTION:Le Cafe или другое заранее проверенное место. Стол не забронирован.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-service@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Рождественское богослужение — время уточнить
+LOCATION:Гомель\, Петропавловский собор\, пл. Ленина\, 6
+DESCRIPTION:Вечером после ужина. Точное расписание 2027 года не подтверждено.
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:20270107-guide@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270107T110000
-DTEND;TZID=Europe/Minsk:20270107T133000
-SUMMARY:Индивидуальная экскурсия по Гомелю на белорусском
-LOCATION:Гомель\, Советская\, 1 (предложенная точка встречи)
-DESCRIPTION:Гид-кандидат: Вероника с Белкрая. Дата\, белорусский язык\, 2–2.5 часа\, собака и цена НЕ подтверждены. Базовый опубликованный маршрут: 1.5 часа\, 68 EUR за группу.
-STATUS:TENTATIVE
-URL:https://belkraj.by/belarus/gomel/experience/progulka-po-gorodu
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107-circus@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270107T150000
-DTEND;TZID=Europe/Minsk:20270107T171500
-SUMMARY:«Королевский цирк» — сеанс 15:00
-LOCATION:Гомельский государственный цирк
-DESCRIPTION:Официальное расписание подтверждено. Билеты не куплены. Касса: +375 232 33-77-86. Продолжительность около 2 ч 15 мин с антрактом.
-STATUS:TENTATIVE
-URL:https://gomel-circus.narod.ru/a/afisha.htm
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270107T130000
+DTEND;TZID=Europe/Minsk:20270107T150000
+SUMMARY:Экскурсия по Гомелю с Викторией
+LOCATION:Гомель\, место встречи по договорённости
+DESCRIPTION:Начало в 13:00 подтверждено пользователем. Два часа — плановый резерв.
+STATUS:CONFIRMED
 BEGIN:VALARM
-TRIGGER:-PT45M
+TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:Выход к цирку
+DESCRIPTION:Встреча с Викторией через 30 минут
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270107-dinner@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270107T183000
-DTEND;TZID=Europe/Minsk:20270107T193000
-SUMMARY:Ужин или рождественский концерт — по афише
+UID:20270107-lunch@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270107T150000
+DTEND;TZID=Europe/Minsk:20270107T160000
+SUMMARY:Обед после экскурсии
 LOCATION:Гомель
-DESCRIPTION:Концерт 2027 пока не анонсирован. ОКЦ: ул. Ланге\, 17\, касса +375 44 544-44-01. Альтернатива: ранний ужин или цирк в 18:30.
+DESCRIPTION:Ориентир после окончания экскурсии. Место выбрать заранее.
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270107-return@gomel-guide.local
-DTSTAMP:20261227T155700Z
-DTSTART;TZID=Europe/Minsk:20270107T200000
-DTEND;TZID=Europe/Minsk:20270107T233000
-SUMMARY:Возвращение Гомель → Минск
-DESCRIPTION:Только при хорошей погоде и отдохнувшем водителе. Безопасная альтернатива — дополнительная ночь в Гомеле.
+UID:20270107-musical@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Тайны зимней ночи — время и вход уточнить
+LOCATION:Гомель\, Преображенский храм\, ул. Каменщикова\, 9
+DESCRIPTION:Мюзикл по плану пользователя. Афиша 2027 года пока не опубликована. Тел. +375 232 24-04-03.
+STATUS:TENTATIVE
+URL:https://favor.by/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-checkout@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270108T093000
+DTEND;TZID=Europe/Minsk:20270108T100000
+SUMMARY:Выезд из отеля
+LOCATION:Гомель
+DESCRIPTION:Вторая ночь завершена. Ночь на 9 января — дома в Минске.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-novobelitsa@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270108T100000
+DTEND;TZID=Europe/Minsk:20270108T104500
+SUMMARY:Новобелица — Александро-Невский храм
+LOCATION:Гомель\, ул. Ильича\, 126а
+DESCRIPTION:Короткий осмотр и прогулка по погоде.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-streshin@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270108T121500
+DTEND;TZID=Europe/Minsk:20270108T133000
+SUMMARY:Стрешин — Покровская церковь и Замковая гора
+LOCATION:Стрешин
+DESCRIPTION:Церковь 1807 года. Городище только при безопасной погоде.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-return@gomel-guide.local
+DTSTAMP:20261227T180000Z
+DTSTART;TZID=Europe/Minsk:20270108T143000
+DTEND;TZID=Europe/Minsk:20270108T180000
+SUMMARY:Стрешин → Минск\, домой
+DESCRIPTION:Дневное возвращение с паузами и запасом на зимнюю дорогу.
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
