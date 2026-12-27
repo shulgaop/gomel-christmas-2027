@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Семейный гид по Ветке и Гомелю на Рождество, 6–7 января 2027: батлейка, музей, гид на белорусском языке, pet-friendly отели и еда.">
+<title>Раство ў Гомелі — семейный гид на 6–7 января 2027</title>
+<style>
+@font-face{font-family:Golos;src:url('https://raw.githubusercontent.com/google/fonts/main/ofl/golostext/GolosText%5Bwght%5D.ttf') format('truetype');font-weight:400 900;font-display:swap}
+@font-face{font-family:Literata;src:url('https://raw.githubusercontent.com/google/fonts/main/ofl/literata/Literata%5Bopsz,wght%5D.ttf') format('truetype');font-weight:400 900;font-display:swap}
+:root{
+  --ink-900:oklch(17% 0 0);--ink-700:oklch(30% 0 0);--ink-500:oklch(45% 0 0);
+  --paper:oklch(96% .008 85);--paper-dim:oklch(88% .01 85);
+  --gold:oklch(82% .16 75);--gold-dark:oklch(58% .12 65);--sage:oklch(85% .08 125);
+  --bg:var(--paper);--text:var(--ink-900);--muted:var(--ink-700);--accent:var(--gold);
+  --display:Literata,Georgia,serif;--body:Golos,'Segoe UI',sans-serif;
+  --step-1:8px;--step-2:16px;--step-3:24px;--step-4:32px;--step-6:48px;--step-8:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:16px/1.65 var(--body);color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.no-scroll{overflow:hidden}
+body.locked{overflow:hidden}
+body.locked>:not(.gate){visibility:hidden}
+.gate{position:fixed;inset:0;z-index:100;background:var(--gold);color:var(--ink-900);display:grid;place-items:center;padding:24px}
+.gate[hidden]{display:none}
+.gate-inner{width:min(460px,100%)}
+.gate-inner h1{font-size:clamp(46px,8vw,76px);margin:18px 0}
+.gate-form{margin-top:32px;display:grid;gap:12px}
+.gate-form label{font-weight:650}
+.gate-input{min-height:52px;width:100%;border:2px solid var(--ink-900);background:var(--paper);color:var(--ink-900);padding:12px 14px;border-radius:0}
+.gate-error{min-height:24px;font-weight:650}
+.gate-note{font-size:13px;margin-top:24px;max-width:44ch}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button,a{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.light :focus-visible,.gold-section :focus-visible{outline-color:var(--ink-900)}
+::selection{background:oklch(82% .16 75 / .45)}
+.wrap{width:min(1180px,100%);margin-inline:auto;padding-inline:24px}
+.narrow{max-width:720px}
+.section{padding-block:64px;position:relative}
+.dark{background:var(--ink-900);color:var(--paper);--muted:var(--paper-dim)}
+.gold-section{background:var(--gold);color:var(--ink-900);--muted:var(--ink-700)}
+.light{background:var(--paper);color:var(--ink-900)}
+.sage{background:var(--sage);color:var(--ink-900)}
+h1,h2,h3{font-family:var(--display);font-weight:650;line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,70px);max-width:13ch}
+h3{font-size:clamp(24px,3vw,34px)}
+p{max-width:70ch}
+.small{font-size:13px;line-height:1.5;color:var(--muted)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.muted{color:var(--muted)}
+.topbar{position:absolute;inset:0 0 auto;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;font-size:13px;font-weight:650}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand-mark{width:28px;height:28px}
+.topbar-links{display:flex;gap:20px;align-items:center}
+.topbar-links a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.hero{min-height:100dvh;background:var(--gold);color:var(--ink-900);position:relative;display:grid;align-items:end;overflow:hidden;padding-block:110px 48px}
+.hero-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;align-items:end;position:relative;z-index:2}
+.hero-copy{grid-column:1/9}
+.hero h1{font-size:clamp(58px,10.5vw,152px);max-width:8ch;line-height:.88;margin:20px 0 28px}
+.hero-sub{font-size:clamp(18px,2vw,24px);max-width:36ch;line-height:1.45}
+.hero-side{grid-column:10/13;padding-bottom:10px}
+.hero-date{font-family:var(--display);font-size:clamp(42px,5vw,72px);line-height:.95;letter-spacing:-.05em;margin-bottom:14px}
+.hero-photo{position:absolute;width:min(62vw,850px);aspect-ratio:16/10;right:-9vw;top:8vh;border-radius:50%;overflow:hidden;opacity:.5;mix-blend-mode:multiply;transform:rotate(-5deg);z-index:1}
+.hero-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{border:1.5px solid currentColor;background:transparent;color:inherit;min-height:48px;padding:12px 20px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:650;line-height:1.25;transition:background-color .2s,color .2s,opacity .2s,transform .2s;border-radius:0}
+.btn:hover{opacity:.82}.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--ink-900);color:var(--gold);border-color:var(--ink-900)}
+.btn-primary:hover{background:var(--paper);color:var(--ink-900);opacity:1}
+.btn-gold{background:var(--gold);color:var(--ink-900);border-color:var(--gold)}
+.btn-small{min-height:44px;padding:9px 14px;font-size:14px}
+.icon{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.corner-note{display:none;position:absolute;right:24px;bottom:22px;z-index:3;font-size:12px;max-width:260px;text-align:right}
+.trip-strip{background:var(--ink-900);color:var(--paper);padding-block:18px}
+.trip-strip .wrap{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.trip-strip strong{color:var(--gold)}
+.notice{border-top:2px solid currentColor;padding-top:16px;margin-top:28px;display:grid;grid-template-columns:1fr 2fr;gap:24px}
+.notice strong{font-family:var(--display);font-size:24px;line-height:1.15}
+.section-head{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;align-items:end;margin-bottom:48px}
+.section-head p{font-size:18px}
+.day-tabs{display:flex;gap:0;margin-bottom:32px;border-bottom:2px solid var(--paper)}
+.day-tab{min-height:52px;padding:12px 20px;background:transparent;color:var(--paper);border:0;border-bottom:4px solid transparent;font-weight:650}
+.day-tab[aria-selected=true]{border-bottom-color:var(--gold);color:var(--gold)}
+.planner{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:48px;align-items:start}
+.event-deck{position:relative;min-height:410px}
+.event-card{background:var(--paper);color:var(--ink-900);--muted:var(--ink-700);padding:32px;display:grid;grid-template-columns:100px 1fr;gap:24px;position:relative;box-shadow:12px 12px 0 var(--gold)}
+.event-card[hidden]{display:none}
+.event-time{font-family:var(--display);font-size:30px;line-height:1.05;color:var(--gold-dark)}
+.event-card h3{margin:7px 0 14px}
+.event-card p{max-width:55ch}
+.event-topline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tag{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--gold);color:var(--ink-900)}
+.tag-neutral{background:var(--paper-dim)}
+.event-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.checkline{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:14px;font-weight:650;cursor:pointer;min-height:44px}
+.checkline input{width:22px;height:22px;accent-color:var(--gold-dark);flex:none}
+.deck-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px}
+.deck-buttons{display:flex;gap:8px}
+.icon-btn{width:48px;height:48px;border:1.5px solid currentColor;background:transparent;color:inherit;display:inline-grid;place-items:center;transition:background-color .2s,color .2s}
+.icon-btn:hover{background:var(--gold);color:var(--ink-900)}
+.deck-count{font-family:var(--display);font-size:28px}
+.trip-facts{border-top:2px solid var(--gold)}
+.fact{padding:18px 0;border-bottom:1px solid oklch(96% .008 85 / .28)}
+.fact strong{display:block;font-size:22px;color:var(--gold);font-family:var(--display)}
+.full-day{margin-top:32px}
+.full-day[hidden]{display:none}
+.full-day-list{display:grid;gap:0;border-top:1px solid oklch(96% .008 85 / .3)}
+.full-day-item{display:grid;grid-template-columns:90px 1fr auto;gap:16px;padding:16px 0;border-bottom:1px solid oklch(96% .008 85 / .3);align-items:start}
+.full-day-item a{color:var(--gold)}
+.status-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px}
+.status-item{border-top:2px solid var(--ink-900);padding-top:18px}
+.status-line{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.status-label{font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.05em}
+.status-ok{background:var(--sage);padding:4px 8px}
+.status-wait{background:var(--gold);padding:4px 8px}
+.status-item h3{font-size:28px;margin-bottom:10px}
+.status-item .btn{margin-top:18px}
+details.request{border-top:2px solid var(--ink-900);margin-top:32px}
+details.request summary{cursor:pointer;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-family:var(--display);font-size:26px;font-weight:650;list-style:none}
+details.request summary::-webkit-details-marker{display:none}
+details.request summary::after{content:'+';font-family:var(--body);font-size:30px}
+details.request[open] summary::after{content:'−'}
+.request-body{padding:0 0 24px}
+.request-text{white-space:pre-wrap;background:var(--ink-900);color:var(--paper);padding:24px;font-size:15px;line-height:1.6;max-height:420px;overflow:auto}
+.copy-feedback{display:inline-block;margin-left:12px;font-size:13px}
+.ribbon{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:2px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.place-card{background:var(--paper);color:var(--ink-900);padding:28px;min-height:390px;display:flex;flex-direction:column;scroll-snap-align:start}
+.place-card:nth-child(2){background:var(--gold)}
+.place-card:nth-child(3){background:var(--sage)}
+.place-card h3{margin:16px 0 12px}
+.place-card .price{font-family:var(--display);font-size:28px;line-height:1.1}
+.place-card .place-actions{margin-top:auto;padding-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+.place-card ul{margin:16px 0 0 18px;font-size:14px}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px}
+.food-item{border-top:2px solid currentColor;padding-top:16px}
+.food-item h3{font-size:26px;margin:8px 0 12px}
+.food-item .btn{margin-top:14px}
+.audio-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center}
+.audio-copy{grid-column:1/7;position:relative;z-index:2}
+.audio-visual{grid-column:8/13;position:relative}
+.oval-photo{aspect-ratio:4/5;border-radius:50%;overflow:hidden;opacity:.58;mix-blend-mode:multiply;transform:rotate(5deg)}
+.oval-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.audio-tabs{display:flex;gap:0;margin:28px 0 18px}
+.audio-tab{background:transparent;color:inherit;border:1.5px solid var(--ink-900);min-height:46px;padding:8px 20px;font-weight:700}
+.audio-tab[aria-selected=true]{background:var(--ink-900);color:var(--gold)}
+.audio-text{font-family:var(--display);font-size:20px;line-height:1.65;max-width:58ch;min-height:250px}
+.audio-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.speech-status{font-size:13px;max-width:320px}
+.culture-intro{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:start}
+.culture-list{margin-top:48px;border-top:2px solid var(--ink-900)}
+.culture-item{display:grid;grid-template-columns:1fr 2fr;gap:32px;padding:28px 0;border-bottom:1px solid var(--ink-500)}
+.culture-item h3{font-size:30px}
+.culture-item a{color:var(--gold-dark)}
+.photo-feature{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;margin-top:48px;align-items:end}
+.photo-feature img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.photo-caption{font-size:13px;margin-top:10px;color:var(--muted)}
+.source-list{columns:2;column-gap:40px;margin-top:32px}
+.source-list li{break-inside:avoid;margin:0 0 14px 18px;font-size:14px}
+.source-list a{color:var(--gold)}
+.footer-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.sticky-nav{position:fixed;z-index:10;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink-900);color:var(--paper);display:none;border:1px solid var(--ink-500);max-width:calc(100% - 24px)}
+.sticky-nav a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 16px;text-decoration:none;font-size:13px;white-space:nowrap}
+.sticky-nav a:hover{color:var(--gold)}
+.toast{position:fixed;z-index:20;left:50%;bottom:80px;transform:translate(-50%,20px);background:var(--paper);color:var(--ink-900);padding:12px 18px;border:2px solid var(--ink-900);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:900px){
+  .hero-copy{grid-column:1/11}.hero-side{grid-column:10/13}.hero-photo{width:85vw;right:-28vw;top:10vh}
+  .planner{grid-template-columns:1fr}.trip-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.fact{border-bottom:0}
+  .status-board{grid-template-columns:1fr}.food-grid{grid-template-columns:1fr 1fr}.audio-copy{grid-column:1/8}.audio-visual{grid-column:8/13}
+}
+@media (max-width:640px){
+  .wrap{padding-inline:20px}.section{padding-block:48px}.topbar-links a:first-child{display:none}.topbar{padding-block:12px}
+  .hero{padding-block:88px 36px;min-height:100dvh}.hero-grid{display:block}.hero h1{font-size:clamp(54px,18vw,88px);margin-top:16px}.hero-sub{font-size:17px;max-width:27ch}
+  .hero-side{margin-top:28px;display:flex;justify-content:space-between;align-items:end;gap:20px}.hero-date{font-size:44px}.hero-photo{width:110vw;right:-50vw;top:7vh;opacity:.38}
+  .hero-actions{margin-top:24px}.hero-actions .btn{width:100%}.corner-note{display:none}.trip-strip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:13px}
+  .section-head{grid-template-columns:1fr;gap:20px;margin-bottom:32px}.section-head p{font-size:16px}.notice{grid-template-columns:1fr;gap:12px}
+  .day-tab{padding-inline:12px;flex:1;font-size:14px}.event-deck{min-height:520px}.event-card{grid-template-columns:1fr;gap:12px;padding:24px;box-shadow:7px 7px 0 var(--gold)}.event-time{font-size:26px}.event-card h3{font-size:28px}
+  .event-actions .btn{flex:1}.deck-controls{flex-wrap:wrap}.trip-facts{grid-template-columns:1fr 1fr}.fact strong{font-size:19px}
+  .full-day-item{grid-template-columns:68px 1fr;font-size:14px}.full-day-item a{grid-column:2}
+  .status-board{gap:28px}.ribbon{grid-auto-columns:86%;margin-right:-20px}.place-card{min-height:400px;padding:24px}.food-grid{grid-template-columns:1fr;gap:28px}
+  .audio-grid{display:flex;flex-direction:column}.audio-visual{width:70%;align-self:flex-end;margin-top:-30px;order:-1}.audio-text{font-size:18px;min-height:330px}.audio-controls .btn{flex:1}
+  .culture-intro{grid-template-columns:1fr;gap:20px}.culture-item{grid-template-columns:1fr;gap:12px}.photo-feature{grid-template-columns:1fr}.source-list{columns:1}
+  .sticky-nav.visible{display:flex}.footer-actions{padding-bottom:64px}.toast{bottom:78px}
+}
+@media print{
+  .topbar,.hero-actions,.sticky-nav,.deck-controls,.day-tabs,.btn,.audio-controls,.toast{display:none!important}
+  .hero{min-height:auto;padding:40px 0}.hero-photo{display:none}.hero h1{font-size:60px}.section{padding:30px 0;break-inside:avoid}
+  .dark{background:white;color:black}.event-card[hidden]{display:none}.event-deck{min-height:auto}.event-card{display:grid!important;box-shadow:none;margin-bottom:12px;break-inside:avoid}.trip-facts{display:none}.full-day{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.hero-photo,.oval-photo{transform:none}}
+</style>
+</head>
+<body class="locked">
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate-inner">
+    <div class="kicker">Личный семейный гид</div>
+    <h1 id="gate-title">Раство<br>ў Гомелі</h1>
+    <p>Введите пароль, чтобы открыть маршрут на этом устройстве.</p>
+    <form class="gate-form" id="gate-form">
+      <label for="gate-password">Пароль</label>
+      <input class="gate-input" id="gate-password" name="password" type="password" autocomplete="current-password" required autofocus>
+      <div class="gate-error" id="gate-error" role="alert"></div>
+      <button class="btn btn-primary" type="submit">Открыть гид</button>
+    </form>
+    <p class="gate-note">После первого ввода доступ сохраняется в этом браузере. Парольный экран не заменяет серверную защиту.</p>
+  </div>
+</div>
+<header class="hero" id="top">
+  <div class="topbar wrap">
+    <a class="brand" href="#top" aria-label="В начало гида">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2v28M4 8l24 16M4 24L28 8M9 4l14 24M23 4L9 28" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      <span>Ветка · Гомель</span>
+    </a>
+    <nav class="topbar-links" aria-label="Основная навигация">
+      <a href="#bookings">Бронирования</a>
+      <a href="./gomel-christmas-2027.ics" download>Календарь ↓</a>
+    </nav>
+  </div>
+  <div class="hero-photo" aria-hidden="true"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Gomel-dvorets_Rumyantsevyh-Paskevichei_-_zima2008.JPG/1920px-Gomel-dvorets_Rumyantsevyh-Paskevichei_-_zima2008.JPG" alt="" width="1600" height="1200"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="kicker">Семейная дорожная книга · Рождество 2027</div>
+      <h1>Раство<br>ў Гомелі</h1>
+      <p class="hero-sub">Батлейка, старинная Ветка, архитектура и городские истории — в одном маршруте.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#route">Открыть план поездки</a>
+        <button class="btn" id="offline-btn" type="button">Проверить офлайн-режим</button>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="hero-date">6—7<br>студзеня</div>
+      <div class="small">среда — четверг · на автомобиле<br>Проверено 27.12.2026 · брони не сделаны</div>
+    </div>
+  </div>
+  <div class="corner-note">Факты и афиши проверены 27 декабря 2026.<br>Брони не сделаны без вашего подтверждения.</div>
+</header>
+<div class="trip-strip">
+  <div class="wrap">
+    <span><strong>2 дня</strong> · Рождество 2027</span>
+    <span><strong>1 ночь</strong> · 6 → 7 января</span>
+    <span><strong>Минск → Гомель → Ветка</strong></span>
+    <span><strong>RU + BE</strong> · pet-friendly</span>
+  </div>
+</div>
+<main>
+<section class="section light" id="route-intro">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Сначала — важное изменение</h2>
+      <div>
+        <p>Официальная афиша переносит батлейку <strong>не в Ветку, а в гомельский филиал музея</strong>. Поэтому спокойный маршрут начинается в Гомеле, а Ветка идёт после обеда.</p>
+        <div class="notice">
+          <strong>Не едем наугад</strong>
+          <p class="muted">Выезд из Минска в 06:45. К 11:15 — у пл. Ленина, 4а. Представление «Царь Ирод» начинается в 12:00. Ветковский музей в этот день открыт до 18:00, вход до 17:30. Так вы не пытаетесь проскочить Ветку до полудня и не рискуете опоздать на спектакль.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section dark" id="route">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>План по часам</h2>
+      <p class="muted">Листайте карточки или откройте весь день. Отметки сохраняются только в этом браузере.</p>
+    </div>
+    <div class="day-tabs" role="tablist" aria-label="День поездки">
+      <button class="day-tab" id="tab-day1" role="tab" aria-selected="true" aria-controls="planner" data-day="day1" type="button">6 января · Гомель + Ветка</button>
+      <button class="day-tab" id="tab-day2" role="tab" aria-selected="false" aria-controls="planner" data-day="day2" type="button">7 января · Гомель</button>
+    </div>
+    <div class="planner" id="planner" role="tabpanel" aria-labelledby="tab-day1">
+      <div>
+        <div class="event-deck" id="event-deck" aria-live="polite"></div>
+        <div class="deck-controls">
+          <div class="deck-buttons">
+            <button class="icon-btn" id="prev-event" type="button" aria-label="Предыдущий пункт"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button class="icon-btn" id="next-event" type="button" aria-label="Следующий пункт"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <div class="deck-count" id="deck-count">1 / 9</div>
+          <button class="btn btn-small" id="toggle-full-day" type="button" aria-expanded="false">Весь день</button>
+        </div>
+        <div class="full-day" id="full-day" hidden></div>
+      </div>
+      <aside class="trip-facts" aria-label="Коротко о маршруте">
+        <div class="fact"><strong>12:00</strong><span class="small">батлейка 6 января</span></div>
+        <div class="fact"><strong>13 BYN</strong><span class="small">билет с человека</span></div>
+        <div class="fact"><strong>68 €</strong><span class="small">базовый тур гида до 6 человек</span></div>
+        <div class="fact"><strong>15:00</strong><span class="small">цирк 7 января · 2 ч 15 мин</span></div>
+        <div class="fact"><strong>План B</strong><span class="small">плохая погода — меньше улицы, больше музея</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="section light" id="bookings">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Что уже найдено — и что нужно сделать</h2>
+      <p>Подтверждены опубликованные афиши и правила размещения. <strong>Ваши места, номер и экскурсия пока не забронированы.</strong> Для оплаты и запросов нужны ваши контакты и согласие.</p>
+    </div>
+    <div class="status-board">
+      <article class="status-item">
+        <div class="status-line"><span class="status-label status-ok">Афиша подтверждена</span><span class="small">1 / 6</span></div>
+        <h3>Батлейка · 6 января, 12:00</h3>
+        <p>«Царь Ирод», Гомель, пл. Ленина, 4а. 13 BYN с человека. Предварительная запись обязательна. Доступность мест и правила с собакой не подтверждены.</p>
+        <a class="btn btn-small" href="tel:+375232509698">Записаться: +375 232 50-96-98</a>
+        <a class="small" href="https://ru.vetka-museum.by/novosti/batlejka-v-vetkovskom-25-12-27-12-06-01" target="_blank" rel="noopener">Официальная афиша ↗</a>
+      </article>
+      <article class="status-item">
+        <div class="status-line"><span class="status-label status-wait">Гид найден · дата свободна?</span><span class="small">2 / 6</span></div>
+        <h3>Вероника · Белкрай</h3>
+        <p>Местный гид, в профиле указаны беларуская и русский. Пешеходная «Прогулка по городу»: 1,5 часа, 8+, 1–6 гостей, 68 € за группу. На странице самого маршрута указан русский — <strong>белорусский язык надо подтвердить отдельно</strong>.</p>
+        <a class="btn btn-small" href="https://belkraj.by/belarus/gomel/experience/progulka-po-gorodu" target="_blank" rel="noopener">Открыть маршрут ↗</a>
+        <button class="btn btn-small" type="button" data-copy-target="guide-request">Копировать запрос</button>
+      </article>
+      <article class="status-item">
+        <div class="status-line"><span class="status-label status-wait">Номер не забронирован</span><span class="small">3 / 6</span></div>
+        <h3>Отель · прежде всего «Замковый»</h3>
+        <p>Центр, ул. Гагарина, 6. Маленькая собака допускается после согласования, подписывается договор; доплата 60 BYN за проживание. Уточните семейный номер, парковку и возможность оставить вещи до 11:00.</p>
+        <a class="btn btn-small" href="tel:+375232750460">+375 232 75-04-60</a>
+        <a class="btn btn-small" href="https://zamkovyj.com/our-services/%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81-%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0%D0%BC%D0%B8/" target="_blank" rel="noopener">Правила с питомцем ↗</a>
+      </article>
+      <article class="status-item">
+        <div class="status-line"><span class="status-label status-wait">Стол и график уточнить</span><span class="small">4 / 6</span></div>
+        <h3>Ужин · Le Cafe</h3>
+        <p>Пр-т Ленина, 29а. Городской справочник отмечает «можно с животными»; обычные часы — 09:00–23:00. На 6 января нужен звонок: праздничный график, стол и небольшая собака.</p>
+        <a class="btn btn-small" href="tel:+375445976227">+375 44 597-62-27</a>
+      </article>
+      <article class="status-item">
+        <div class="status-line"><span class="status-label status-wait">Расписание ждём</span><span class="small">5 / 6</span></div>
+        <h3>Службы · Петропавловский собор</h3>
+        <p>Пл. Ленина, 6. Праздничное расписание на 6–7 января 2027 на странице собора пока не опубликовано. Не закладывайте 17:00 или 23:30 как подтверждённое время — позвоните дежурному священнику.</p>
+        <a class="btn btn-small" href="tel:+375232509192">+375 232 50-91-92</a>
+        <a class="small" href="https://soborgomel.cerkov.ru/raspisanie-bogosluzhenij/" target="_blank" rel="noopener">Страница расписания ↗</a>
+      </article>
+      <article class="status-item">
+        <div class="status-line"><span class="status-label status-ok">Цирк подтверждён</span><span class="small">6 / 6</span></div>
+        <h3>7 января · «Королевский цирк»</h3>
+        <p>Сеансы 11:00, 15:00 и 18:30. В план взят 15:00, чтобы не возвращаться в Минск слишком поздно. Длительность — около 2 ч 15 мин с антрактом. Билеты не куплены. Рождественский концерт 2027 в ОКЦ пока не анонсирован.</p>
+        <a class="btn btn-small" href="tel:+375232337786">Касса: +375 232 33-77-86</a>
+        <a class="small" href="https://gomel-circus.narod.ru/a/afisha.htm" target="_blank" rel="noopener">Официальное расписание ↗</a>
+      </article>
+    </div>
+    <details class="request" id="guide-request-block">
+      <summary>Готовый запрос Веронике на белорусском</summary>
+      <div class="request-body">
+        <p class="small">Отправьте через кнопку «Отправить сообщение» на Белкрае. Просим 2–2,5 часа вместо стандартных 1,5 и заранее согласуем собаку.</p>
+        <div class="request-text" id="guide-request">Добры дзень, Вероніка!
+
+Плануем індывідуальную пешаходную экскурсію па Гомелі 7 студзеня 2027 года, пачатак каля 11:00 (можам падладзіцца пад ваш графік).
+
+Важна, каб экскурсія праходзіла на беларускай мове. Цікавяць палацава-паркавы ансамбль, набярэжная Сажа, архітэктура Станіслава Шабунеўскага і некалькі муралаў.
+
+Падкажыце, калі ласка:
+1. Ці вольныя вы 7 студзеня і ці зможаце правесці экскурсію на беларускай мове?
+2. Ці магчыма пашырыць маршрут да 2–2,5 гадзін без дэгустацыі? Які будзе кошт?
+3. Ці можна ўзяць невялікага сабачку на паводку?
+
+Дзякуй!</div>
+        <button class="btn btn-small" type="button" data-copy-target="guide-request" style="margin-top:16px">Копировать текст</button><span class="copy-feedback" aria-live="polite"></span>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="section sage" id="stay">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Три варианта ночлега</h2>
+      <p>Все три отмечены как принимающие животных, но свободные семейные номера на праздник не проверены. Доплата за собаку не включает стоимость номера.</p>
+    </div>
+    <div class="ribbon" aria-label="Отели, листайте по горизонтали на телефоне">
+      <article class="place-card">
+        <div class="kicker">Выбор для маршрута</div>
+        <h3>Парк-отель «Замковый»</h3>
+        <div class="price">+60 BYN за питомца</div>
+        <ul>
+          <li>ул. Гагарина, 6 · рядом с парком</li>
+          <li>только небольшая собака, по согласованию</li>
+          <li>договор ответственности</li>
+          <li>парковка есть; условия уточнить</li>
+        </ul>
+        <div class="place-actions"><a class="btn btn-small" href="tel:+375232750460">Позвонить</a><a class="btn btn-small" href="https://yandex.by/maps/?text=Гомель%20Гагарина%206" target="_blank" rel="noopener">Маршрут ↗</a></div>
+      </article>
+      <article class="place-card">
+        <div class="kicker">У вокзала</div>
+        <h3>AMAKS Визит-отель</h3>
+        <div class="price">+30 BYN / сутки</div>
+        <ul>
+          <li>ул. Киселёва, 6</li>
+          <li>официально разрешено проживание с животным</li>
+          <li>парковка есть</li>
+          <li>заезд с 14:00 · до парка около 20 минут пешком</li>
+        </ul>
+        <div class="place-actions"><a class="btn btn-small" href="tel:+375232332488">Позвонить</a><a class="btn btn-small" href="https://gomel.amaks-hotels.ru/services/prozhivanie-s-domashnimi-zhivotnymi/" target="_blank" rel="noopener">Правила ↗</a></div>
+      </article>
+      <article class="place-card">
+        <div class="kicker">Гостевой дом</div>
+        <h3>«Свояки»</h3>
+        <div class="price">Доплату уточнить</div>
+        <ul>
+          <li>ул. Ватутина, 40А</li>
+          <li>семейные номера, круглосуточная стойка</li>
+          <li>бесплатная парковка по агрегаторам</li>
+          <li>животные разрешены по агрегаторам — подтвердить напрямую</li>
+        </ul>
+        <div class="place-actions"><a class="btn btn-small" href="tel:+375299562675">Позвонить</a><a class="btn btn-small" href="https://yandex.by/maps/org/svoyaki/1283705278/" target="_blank" rel="noopener">Карточка ↗</a></div>
+      </article>
+    </div>
+    <div class="food-grid">
+      <article class="food-item"><div class="kicker">Ужин 6 января</div><h3>Le Cafe</h3><p class="small">Ленина, 29а · европейская · обычно 09:00–23:00 · справочник указывает «можно с животными».</p><a class="btn btn-small" href="tel:+375445976227">Уточнить стол</a></article>
+      <article class="food-item"><div class="kicker">Кофе и завтрак</div><h3>Varka</h3><p class="small">Речицкий просп., 61А · Яндекс Карты указывают «можно с животными». График на Рождество проверить в карточке перед выходом.</p><a class="btn btn-small" href="https://yandex.by/maps/org/varka/233277850789/" target="_blank" rel="noopener">Открыть карточку ↗</a></article>
+      <article class="food-item"><div class="kicker">Без риска</div><h3>Ужин в номере</h3><p class="small">Если праздничный график или собака не позволяют сесть в зале: заказать еду заранее и поужинать в отеле. Не оставляйте собаку одну без согласия администрации.</p><a class="btn btn-small" href="#bookings">Контакты отелей</a></article>
+    </div>
+  </div>
+</section>
+<section class="section gold-section" id="audio">
+  <div class="wrap audio-grid">
+    <div class="audio-copy">
+      <div class="kicker">Аудиогид · RU / BE</div>
+      <h2 style="margin-top:16px">Город над Сожем</h2>
+      <div class="audio-tabs" role="tablist" aria-label="Язык аудиогида">
+        <button class="audio-tab" id="audio-ru-tab" role="tab" aria-selected="true" aria-controls="audio-text" data-lang="ru" type="button">Русский</button>
+        <button class="audio-tab" id="audio-be-tab" role="tab" aria-selected="false" aria-controls="audio-text" data-lang="be" type="button">Беларуская</button>
+      </div>
+      <div class="audio-text" id="audio-text" role="tabpanel" aria-labelledby="audio-ru-tab"></div>
+      <div class="audio-controls">
+        <button class="btn btn-primary" id="speak-btn" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v6h4l5 4V5L9 9H5zm12 0c1.4 1.7 1.4 4.3 0 6m3-9c3.2 3.3 3.2 8.7 0 12"/></svg>Слушать</button>
+        <button class="btn" id="stop-speech-btn" type="button">Стоп</button>
+        <span class="speech-status" id="speech-status">Озвучка использует голос вашего устройства. Белорусский голос может отсутствовать; текст остаётся доступен.</span>
+      </div>
+    </div>
+    <div class="audio-visual"><div class="oval-photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%D0%93._%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C%2C_%D1%83%D0%BB._%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D0%B0_%D0%B4%D0%BE%D0%BC_44.jpg/1920px-%D0%93._%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C%2C_%D1%83%D0%BB._%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D0%B0_%D0%B4%D0%BE%D0%BC_44.jpg" alt="Дом на улице Кирова, 44 с муралом архитектора Шабуневского" loading="lazy" width="1200" height="900"></div></div>
+  </div>
+</section>
+<section class="section light" id="culture">
+  <div class="wrap">
+    <div class="culture-intro">
+      <div><div class="kicker">После классического маршрута</div><h2 style="margin-top:16px">Другой Гомель</h2></div>
+      <p>Не пытайтесь втиснуть всё в экскурсию. Попросите гида показать один–два адреса, а остальное оставьте на самостоятельную прогулку. Собака на улице остаётся на поводке.</p>
+    </div>
+    <div class="culture-list">
+      <article class="culture-item"><h3>Шабуневский в стрит-арте</h3><div><p>Мурал на доме №44 по улице Кирова создан в 2013 году по идее краеведа Сергея Ляпина, художник — Константин Окунев. Половина лица архитектора напоминает о незавершённом проекте и прерванном творческом пути.</p><a href="https://yandex.by/maps/?text=Гомель%20Кирова%2044" target="_blank" rel="noopener">Построить маршрут ↗</a></div></article>
+      <article class="culture-item"><h3>Городская археология</h3><div><p>Улицы Баумана, Билецкого, Пушкина и Советская соединяют купеческие доходные дома, деревянные детали и тихие дворики. Это удобный зимний маршрут: короткие отрезки, можно быстро вернуться в центр.</p><a href="https://belkraj.by/belarus/gomel/experience/progulka-po-gorodu" target="_blank" rel="noopener">Опорный маршрут Вероники ↗</a></div></article>
+      <article class="culture-item"><h3>DIY и панк-зины</h3><div><p>Архив DIY-Zine сохраняет гомельский раздел и выпуски <em>Defect In Industry</em>, включая номер 2004 года. Это исторический след локальной сцены, а не обещание действующей афиши на январь 2027.</p><a href="http://diy-zine.com/zines/gomel" target="_blank" rel="noopener">Открыть архив ↗</a></div></article>
+      <article class="culture-item"><h3>Музыка и афиши</h3><div><p>Для актуальных неформальных концертов проверяйте локальные площадки ближе к дате. В этой поездке лучше выбрать дневной стрит-арт и цирк.</p><a href="https://24afisha.by/ru/gomel/events/novogodnie-prazdniki/07012027" target="_blank" rel="noopener">Афиша на 7 января ↗</a></div></article>
+    </div>
+    <div class="photo-feature">
+      <div><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/%D0%92%D0%B5%D1%82%D0%BA%D0%B0._%D0%92%D0%B5%D1%82%D0%BA%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%2802%29.jpg" alt="Экспозиция Ветковского музея" loading="lazy" width="650" height="488"><div class="photo-caption">Ветковский музей: экспозиция купеческого интерьера. Фото: Друпаў Аляксей, CC BY-SA 3.0; конвертировано в WebP.</div></div>
+      <div><h3>Что успеть в Ветке за 1,5–2 часа</h3><p style="margin-top:16px">Старообрядческие иконы и старопечатные книги, чеканные оклады, рушники и народное ткачество, купеческий дом Грошикова. Если времени мало, заранее закажите обзорную экскурсию: +375 23 304-27-49. Посещение с собакой согласуйте отдельно.</p><p class="small" style="margin-top:16px">Самостоятельный билет по опубликованному тарифу: взрослый 10 BYN, учащийся 5 BYN за выставочный корпус. Проверьте цены при записи — страница тарифов старая.</p><a class="btn btn-small" style="margin-top:20px" href="https://ru.vetka-museum.by/vremya-raboty-i-tseny" target="_blank" rel="noopener">Тарифы и режим ↗</a></div>
+    </div>
+  </div>
+</section>
+<section class="section dark" id="checklist">
+  <div class="wrap">
+    <div class="section-head"><h2>Перед выездом</h2><p class="muted">Короткий список на 4–5 января. Отдельно проверьте погоду и дорогу: долгосрочный прогноз в гид не зашит.</p></div>
+    <div class="status-board">
+      <div><h3 style="color:var(--gold)">Документы и собака</h3><ul style="margin:20px 0 0 20px"><li>Ветеринарный паспорт и актуальные прививки.</li><li>Поводок, намордник по необходимости, переноска или лежанка.</li><li>Вода, миска, корм, пакеты, полотенце для лап.</li><li>Письменные подтверждения отеля, гида и кафе.</li></ul></div>
+      <div><h3 style="color:var(--gold)">Автомобиль и связь</h3><ul style="margin:20px 0 0 20px"><li>Зимние шины, омывайка, щётка и скрепер.</li><li>Зарядки, power bank, офлайн-карты.</li><li>Запас 30–45 минут на зимнюю дорогу.</li><li>Не планировать ночной возврат при усталости водителя.</li></ul></div>
+      <div><h3 style="color:var(--gold)">Последние звонки</h3><ul style="margin:20px 0 0 20px"><li>Батлейка: билеты и правила с питомцем.</li><li>Гид: дата, BE, собака, точная цена.</li><li>Собор и ОКЦ: праздничная программа.</li><li>Цирк: билеты на 15:00.</li></ul></div>
+    </div>
+    <div class="footer-actions"><a class="btn btn-gold" href="./gomel-christmas-2027.ics" download>Скачать календарь .ics</a><button class="btn" id="print-btn" type="button">Печать / PDF</button></div>
+  </div>
+</section>
+<section class="section dark" id="sources" style="padding-top:0">
+  <div class="wrap">
+    <details class="request" style="border-color:var(--paper)">
+      <summary>Источники и дата проверки</summary>
+      <div class="request-body"><p class="small">Проверено 27 декабря 2026. Праздничные часы заведений и доступность бронирования могут измениться.</p>
+        <ul class="source-list">
+          <li><a href="https://ru.vetka-museum.by/novosti/batlejka-v-vetkovskom-25-12-27-12-06-01" target="_blank" rel="noopener">Ветковский музей — афиша батлейки, 12.12.2026 ↗</a></li>
+          <li><a href="https://ru.vetka-museum.by/novosti/kak-my-rabotaem-v-prazdnichnye-dni" target="_blank" rel="noopener">Ветковский музей — праздничный график, 10.12.2026 ↗</a></li>
+          <li><a href="https://belkraj.by/host/veronika-6" target="_blank" rel="noopener">Белкрай — профиль Вероники ↗</a></li>
+          <li><a href="https://belkraj.by/belarus/gomel/experience/progulka-po-gorodu" target="_blank" rel="noopener">Белкрай — «Прогулка по городу» ↗</a></li>
+          <li><a href="https://zamkovyj.com/our-services/%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81-%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0%D0%BC%D0%B8/" target="_blank" rel="noopener">«Замковый» — размещение с питомцами ↗</a></li>
+          <li><a href="https://gomel.amaks-hotels.ru/services/prozhivanie-s-domashnimi-zhivotnymi/" target="_blank" rel="noopener">AMAKS — проживание с животными ↗</a></li>
+          <li><a href="https://citymix.by/gomel/gastromix/catalog/f:pet-friendly" target="_blank" rel="noopener">Citymix — pet-friendly заведения Гомеля ↗</a></li>
+          <li><a href="https://soborgomel.cerkov.ru/kontakty/" target="_blank" rel="noopener">Петропавловский собор — контакты ↗</a></li>
+          <li><a href="https://gomel-circus.narod.ru/a/afisha.htm" target="_blank" rel="noopener">Гомельский государственный цирк — афиша ↗</a></li>
+          <li><a href="https://street.gomelhistory.by/art-obekty-gomelya/muraly-v-gomele/" target="_blank" rel="noopener">Gomelhistory — муралы Гомеля ↗</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Gomel-dvorets_Rumyantsevyh-Paskevichei_-_zima2008.JPG" target="_blank" rel="noopener">Фото дворца: Andrei Suslov, CC BY-SA 3.0 ↗</a></li>
+          <li><a href="https://ru.wikipedia.org/wiki/Файл:Г._Гомель,_ул._Кирова_дом_44.jpg" target="_blank" rel="noopener">Фото дома и мурала: Diluted, CC BY-SA 3.0 ↗</a></li>
+        </ul>
+      </div>
+    </details>
+    <p class="small" style="margin-top:28px">Шрифты: Golos Text и Literata, SIL Open Font License. Отметки чекбоксов хранятся локально и не отправляются на сервер.</p>
+  </div>
+</section>
+</main>
+<nav class="sticky-nav" aria-label="Быстрая навигация"><a href="#route">План</a><a href="#bookings">Брони</a><a href="#stay">Отель</a><a href="./gomel-christmas-2027.ics" download>Календарь</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
