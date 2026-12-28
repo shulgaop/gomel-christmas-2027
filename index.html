@@ -163,6 +163,8 @@ details.request[open] summary::after{content:'−'}
 .oval-photo{aspect-ratio:4/5;border-radius:50%;overflow:hidden;opacity:.58;mix-blend-mode:multiply;transform:rotate(5deg)}
 .oval-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
 .audio-tabs{display:flex;gap:0;margin:28px 0 18px}
+.audio-chapters{flex-wrap:wrap;gap:8px;margin-bottom:0}
+.audio-language-tabs{margin-top:12px}
 .audio-tab{background:transparent;color:inherit;border:1.5px solid var(--ink-900);min-height:46px;padding:8px 20px;font-weight:700}
 .audio-tab[aria-selected=true]{background:var(--ink-900);color:var(--gold)}
 .audio-text{font-family:var(--display);font-size:20px;line-height:1.65;max-width:58ch;min-height:250px}
@@ -499,13 +501,19 @@ details.request[open] summary::after{content:'−'}
 <section class="section gold-section" id="audio">
   <div class="wrap audio-grid">
     <div class="audio-copy">
-      <div class="kicker">Аудиогид · RU / BE</div>
-      <h2 style="margin-top:16px">Город над Сожем</h2>
-      <div class="audio-tabs" role="tablist" aria-label="Язык аудиогида">
+      <div class="kicker">Аудиогид · RU / BE · 3 главы</div>
+      <h2 style="margin-top:16px">Истории трёх городов</h2>
+      <p style="margin-top:16px">Выберите город и язык. В каждой главе — шесть дополнительных фактов, удобных для прослушивания в дороге.</p>
+      <div class="audio-tabs audio-chapters" role="tablist" aria-label="Город аудиогида">
+        <button class="audio-tab" id="audio-gomel-tab" role="tab" aria-selected="true" aria-controls="audio-text" data-city="gomel" type="button">Гомель</button>
+        <button class="audio-tab" id="audio-vetka-tab" role="tab" aria-selected="false" aria-controls="audio-text" data-city="vetka" type="button">Ветка</button>
+        <button class="audio-tab" id="audio-streshin-tab" role="tab" aria-selected="false" aria-controls="audio-text" data-city="streshin" type="button">Стрешин</button>
+      </div>
+      <div class="audio-tabs audio-language-tabs" role="tablist" aria-label="Язык аудиогида">
         <button class="audio-tab" id="audio-ru-tab" role="tab" aria-selected="true" aria-controls="audio-text" data-lang="ru" type="button">Русский</button>
         <button class="audio-tab" id="audio-be-tab" role="tab" aria-selected="false" aria-controls="audio-text" data-lang="be" type="button">Беларуская</button>
       </div>
-      <div class="audio-text" id="audio-text" role="tabpanel" aria-labelledby="audio-ru-tab"></div>
+      <div class="audio-text" id="audio-text" role="tabpanel" aria-labelledby="audio-gomel-tab audio-ru-tab"></div>
       <div class="audio-controls">
         <button class="btn btn-primary" id="speak-btn" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v6h4l5 4V5L9 9H5zm12 0c1.4 1.7 1.4 4.3 0 6m3-9c3.2 3.3 3.2 8.7 0 12"/></svg>Слушать</button>
         <button class="btn" id="stop-speech-btn" type="button">Стоп</button>
