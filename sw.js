@@ -1,4 +1,4 @@
-const CACHE = 'gomel-guide-v8';
+const CACHE = 'gomel-guide-v9';
 const LOCAL = ['./', './index.html', './src/main.js', './gomel-christmas-2027.ics', './assets/favicon.svg', './sw.js'];
 const REMOTE = [
   'https://raw.githubusercontent.com/google/fonts/main/ofl/golostext/GolosText%5Bwght%5D.ttf',

@@ -468,6 +468,14 @@ document.querySelector('#stop-speech-btn').addEventListener('click', () => {
   document.querySelector('#speak-btn').lastChild.textContent = 'Слушать';
 });
 
+const siteMenu = document.querySelector('#site-menu');
+siteMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { siteMenu.open = false; }));
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape' || !siteMenu.open) return;
+  siteMenu.open = false;
+  siteMenu.querySelector('summary').focus();
+});
+
 document.querySelector('#print-btn').addEventListener('click', () => window.print());
 
 const stickyNav = document.querySelector('.sticky-nav');
@@ -491,7 +499,7 @@ document.querySelector('#offline-btn').addEventListener('click', async () => {
   }
   try {
     await navigator.serviceWorker.ready;
-    const cache = await caches.open('gomel-guide-v8');
+    const cache = await caches.open('gomel-guide-v9');
     const requests = await cache.keys();
     toast(requests.length >= 8 ? `Офлайн-копия готова: ${requests.length} файлов` : 'Копия ещё создаётся. Откройте гид с интернетом и повторите через минуту.');
   } catch {
