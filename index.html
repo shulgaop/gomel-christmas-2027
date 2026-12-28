@@ -126,6 +126,13 @@ p{max-width:70ch}
 .status-wait{background:var(--gold);padding:4px 8px}
 .status-item h3{font-size:28px;margin-bottom:10px}
 .status-item .btn{margin-top:18px}
+.city-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.city-note{border-top:2px solid var(--ink-900);padding-top:20px;display:flex;flex-direction:column;align-items:flex-start}
+.city-note h3{margin-bottom:16px}
+.city-note p{margin-bottom:16px}
+.city-note a{color:var(--gold-dark)}
+.city-photo{width:100%;aspect-ratio:16/10;object-fit:cover;margin-bottom:6px}
+.city-note .source-link{margin-top:auto;padding-top:8px}
 details.request{border-top:2px solid var(--ink-900);margin-top:32px}
 details.request summary{cursor:pointer;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-family:var(--display);font-size:26px;font-weight:650;list-style:none}
 details.request summary::-webkit-details-marker{display:none}
@@ -177,7 +184,7 @@ details.request[open] summary::after{content:'−'}
 @media (max-width:900px){
   .hero-copy{grid-column:1/11}.hero-side{grid-column:10/13}.hero-photo{width:85vw;right:-28vw;top:10vh}
   .planner{grid-template-columns:1fr}.trip-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.fact{border-bottom:0}
-  .status-board{grid-template-columns:1fr}.food-grid{grid-template-columns:1fr 1fr}.audio-copy{grid-column:1/8}.audio-visual{grid-column:8/13}
+  .status-board{grid-template-columns:1fr}.city-grid{grid-template-columns:1fr}.food-grid{grid-template-columns:1fr 1fr}.audio-copy{grid-column:1/8}.audio-visual{grid-column:8/13}
 }
 @media (max-width:640px){
   .wrap{padding-inline:20px}.section{padding-block:48px}.topbar-links a:first-child{display:none}.topbar{padding-block:12px}
@@ -189,7 +196,7 @@ details.request[open] summary::after{content:'−'}
   .day-tab{padding-inline:12px;flex:1;font-size:14px}.event-deck{min-height:520px}.event-card{grid-template-columns:1fr;gap:12px;padding:24px;box-shadow:7px 7px 0 var(--gold)}.event-time{font-size:26px}.event-card h3{font-size:28px}
   .event-actions .btn{flex:1}.deck-controls{flex-wrap:wrap}.trip-facts{grid-template-columns:1fr 1fr}.fact strong{font-size:19px}
   .full-day-item{grid-template-columns:68px 1fr;font-size:14px}.full-day-item a{grid-column:2}
-  .status-board{gap:28px}.ribbon{grid-auto-columns:86%;margin-right:-20px}.place-card{min-height:400px;padding:24px}.food-grid{grid-template-columns:1fr;gap:28px}
+  .status-board{gap:28px}.city-grid{gap:32px}.ribbon{grid-auto-columns:86%;margin-right:-20px}.place-card{min-height:400px;padding:24px}.food-grid{grid-template-columns:1fr;gap:28px}
   .audio-grid{display:flex;flex-direction:column}.audio-visual{width:70%;align-self:flex-end;margin-top:-30px;order:-1}.audio-text{font-size:18px;min-height:330px}.audio-controls .btn{flex:1}
   .culture-intro{grid-template-columns:1fr;gap:20px}.culture-item{grid-template-columns:1fr;gap:12px}.photo-feature{grid-template-columns:1fr}.source-list{columns:1}
   .sticky-nav.visible{display:flex}.footer-actions{padding-bottom:64px}.toast{bottom:78px}
@@ -307,6 +314,47 @@ details.request[open] summary::after{content:'−'}
         <div class="fact"><strong>Каменщикова, 9</strong><span class="small">мюзикл «Тайны зимней ночи» · время уточнить</span></div>
         <div class="fact"><strong>План B</strong><span class="small">при плохой дороге сокращаем остановки, не запас времени</span></div>
       </aside>
+    </div>
+  </div>
+</section>
+<section class="section light" id="places">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Города маршрута</h2>
+      <p>Коротко о том, что делает каждое место особенным: важные даты, детали и идеи для осмотра.</p>
+    </div>
+    <div class="city-grid">
+      <article class="city-note">
+        <img class="city-photo" src="https://upload.wikimedia.org/wikipedia/commons/7/78/%D0%92%D0%B5%D1%82%D0%BA%D0%B0._%D0%92%D0%B5%D1%82%D0%BA%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%2802%29.jpg" alt="Экспозиция Ветковского музея" loading="lazy" width="650" height="488">
+        <div class="photo-caption">Ветковский музей. Фото: Друпаў Аляксей, CC BY-SA 3.0.</div>
+        <div class="kicker" style="margin-top:20px">6 января · старообрядчество и музей</div>
+        <h3>Ветка</h3>
+        <p>Город основан русскими переселенцами в <strong>1683 году</strong> как слобода свободных людей и стал важным духовным и культурным центром старообрядчества. Ветку дважды сжигали — в 1735 и 1764 годах, но она возрождалась.</p>
+        <p>Ветковский музей вырос из частной коллекции Фёдора Шклярова и был основан в <strong>1978 году</strong>. В доме купца Грошикова собраны старообрядческие иконы, старопечатные и рукописные книги, чеканные оклады, рушники и предметы народного ткачества.</p>
+        <p>По местной легенде, переселенцы пустили икону по Сожу, привязав к ней ветку дерева. По этой примете будто бы получили название сначала остров, а затем и селение. Во время осмотра обратите внимание на мастерскую иконописца и купеческий интерьер.</p>
+        <a class="small source-link" href="https://ru.vetka-museum.by/o-muzee/ekspozitsii-muzeya/istoriya-goroda-vetka" target="_blank" rel="noopener">История Ветки и легенда об иконе ↗</a>
+      </article>
+      <article class="city-note">
+        <img class="city-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/%D0%A1%D1%82%D1%80%D1%8D%D1%88%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B0%D1%80%D0%BA%D0%B2%D0%B0._2025_%D0%B3.png/960px-%D0%A1%D1%82%D1%80%D1%8D%D1%88%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B0%D1%80%D0%BA%D0%B2%D0%B0._2025_%D0%B3.png.png" alt="Покровская церковь в Стрешине" loading="lazy" width="960" height="540">
+        <div class="photo-caption">Покровская церковь, 2025 год. Фото: Dzmitry133, CC BY-SA 4.0.</div>
+        <div class="kicker" style="margin-top:20px">8 января · Днепр и архитектура</div>
+        <h3>Стрешин</h3>
+        <p>Посёлок стоит на Днепре. На мысу его правого берега сохранилось городище: археологи установили, что уже в <strong>XII веке</strong> здесь существовал деревянный замок с валами и рвом. В письменных источниках Стрешин упоминается в <strong>1399 году</strong>.</p>
+        <p>Покровская церковь <strong>1807 года</strong> — редкий пример центрической композиции в классицизме: полукруглые пристройки, три парадных входа, широкие окна и почти светский характер архитектуры. Именно она станет главной точкой нашей остановки.</p>
+        <p>Со Стрешином связан святой праведный <strong>Иоанн Кормянский</strong>: он родился здесь, а его отец служил в местном храме. После осмотра церкви можно коротко пройти к Замковой горе и посмотреть на Днепр — только при безопасной погоде.</p>
+        <a class="small source-link" href="https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B5%D1%88%D0%B8%D0%BD" target="_blank" rel="noopener">История и достопримечательности Стрешина ↗</a>
+      </article>
+      <article class="city-note">
+        <img class="city-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Gomel-dvorets_Rumyantsevyh-Paskevichei_-_zima2008.JPG/1920px-Gomel-dvorets_Rumyantsevyh-Paskevichei_-_zima2008.JPG" alt="Дворец Румянцевых и Паскевичей зимой" loading="lazy" width="1600" height="1200">
+        <div class="photo-caption">Дворец Румянцевых и Паскевичей. Фото: Andrei Suslov, CC BY-SA 3.0.</div>
+        <div class="kicker" style="margin-top:20px">6–8 января · Сож и городские истории</div>
+        <h3>Гомель</h3>
+        <p>Гомель впервые упоминается в <strong>1142 году</strong>. Его исторический центр сформировался на берегу Сожа. Дворец и парк Румянцевых и Паскевичей оформились в конце XVIII–XIX веке; в 1834 году имение приобрёл фельдмаршал Иван Паскевич. Сегодня во дворце работает музей.</p>
+        <p>За парадным фасадом стоит увидеть и другой Гомель: купеческие дома и тихие дворики на улицах Баумана, Билецкого и Пушкина, архитектуру Станислава Шабуневского и его портрет на доме №44 по улице Кирова.</p>
+        <p>Ильинская церковь на Ильинском спуске, 1 — <strong>самый старый сохранившийся старообрядческий храм в Беларуси</strong>. Она была построена в 1773–1774 годах и освящена в 1794-м. Это действующий храм, поэтому осмотр и фотосъёмку согласуем заранее.</p>
+        <a class="small source-link" href="https://www.palacegomel.by/index.php?do=static&page=history" target="_blank" rel="noopener">История дворцово-паркового ансамбля ↗</a>
+        <a class="small" href="https://rpsc.ru/church/gomel/" target="_blank" rel="noopener">История Ильинского храма ↗</a>
+      </article>
     </div>
   </div>
 </section>
@@ -440,7 +488,7 @@ details.request[open] summary::after{content:'−'}
       <article class="culture-item"><h3>Шабуневский в стрит-арте</h3><div><p>Мурал на доме №44 по улице Кирова создан в 2013 году по идее краеведа Сергея Ляпина, художник — Константин Окунев. Половина лица архитектора напоминает о незавершённом проекте и прерванном творческом пути.</p><a href="https://yandex.by/maps/?text=Гомель%20Кирова%2044" target="_blank" rel="noopener">Построить маршрут ↗</a></div></article>
       <article class="culture-item"><h3>Городская археология</h3><div><p>Улицы Баумана, Билецкого, Пушкина и Советская соединяют купеческие доходные дома, деревянные детали и тихие дворики. Это удобный зимний маршрут: короткие отрезки, можно быстро вернуться в центр.</p><a href="https://yandex.by/maps/?text=Гомель%20Советская%201" target="_blank" rel="noopener">Открыть центр на карте ↗</a></div></article>
       <article class="culture-item"><h3>DIY и панк-зины</h3><div><p>Архив DIY-Zine сохраняет гомельский раздел и выпуски <em>Defect In Industry</em>, включая номер 2004 года. Это исторический след локальной сцены, а не обещание действующей афиши на январь 2027.</p><a href="http://diy-zine.com/zines/gomel" target="_blank" rel="noopener">Открыть архив ↗</a></div></article>
-      <article class="culture-item"><h3>Рождественский мюзикл</h3><div><p>«Тайны зимней ночи» — часть вашего плана на 7 января в Преображенском храме. Не путайте найденную афишу 2024 года с программой 2027-го: время и условия входа надо подтвердить по телефону храма.</p><a href="https://favor.by/" target="_blank" rel="noopener">Официальные новости храма ↗</a></div></article>
+      <article class="culture-item"><h3>Рождественский мюзикл</h3><div><p>«Тайны зимней ночи» — часть вашего плана на 7 января в Преображенском храме. Не путайте найденную афиша 2024 года с программой 2027-го: время и условия входа надо подтвердить по телефону храма.</p><a href="https://favor.by/" target="_blank" rel="noopener">Официальные новости храма ↗</a></div></article>
     </div>
     <div class="photo-feature">
       <div><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/%D0%92%D0%B5%D1%82%D0%BA%D0%B0._%D0%92%D0%B5%D1%82%D0%BA%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%2802%29.jpg" alt="Экспозиция Ветковского музея" loading="lazy" width="650" height="488"><div class="photo-caption">Ветковский музей: экспозиция купеческого интерьера. Фото: Друпаў Аляксей, CC BY-SA 3.0; конвертировано в WebP.</div></div>
@@ -480,6 +528,12 @@ details.request[open] summary::after{content:'−'}
           <li><a href="https://gomel.amaks-hotels.ru/services/prozhivanie-s-domashnimi-zhivotnymi/" target="_blank" rel="noopener">AMAKS — проживание с животными ↗</a></li>
           <li><a href="https://citymix.by/gomel/gastromix/catalog/f:pet-friendly" target="_blank" rel="noopener">Citymix — pet-friendly заведения Гомеля ↗</a></li>
           <li><a href="https://street.gomelhistory.by/art-obekty-gomelya/muraly-v-gomele/" target="_blank" rel="noopener">Gomelhistory — муралы Гомеля ↗</a></li>
+          <li><a href="https://ru.vetka-museum.by/o-muzee/ekspozitsii-muzeya/istoriya-goroda-vetka" target="_blank" rel="noopener">Ветковский музей — история города и легенда об иконе ↗</a></li>
+          <li><a href="https://ru.vetka-museum.by/o-muzee/istoriya-muzeya" target="_blank" rel="noopener">Ветковский музей — история основания и коллекции ↗</a></li>
+          <li><a href="https://gomel.gov.by/ru/content/gomel/letopis-gomelya/" target="_blank" rel="noopener">Гомель — летопись города ↗</a></li>
+          <li><a href="https://www.palacegomel.by/index.php?do=static&page=history" target="_blank" rel="noopener">Дворцово-парковый ансамбль — история ↗</a></li>
+          <li><a href="https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B5%D1%88%D0%B8%D0%BD" target="_blank" rel="noopener">Стрешин — история, городище и церковь ↗</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D1%80%D1%8D%D1%88%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B0%D1%80%D0%BA%D0%B2%D0%B0._2025_%D0%B3.png" target="_blank" rel="noopener">Фото Покровской церкви: Dzmitry133, CC BY-SA 4.0 ↗</a></li>
           <li><a href="https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D1%80%D0%B1_%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8F.svg" target="_blank" rel="noopener">Официальный герб Гомеля — Государственный геральдический регистр РБ / Wikimedia Commons ↗</a></li>
           <li><a href="https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Vietka,_Belarus.svg" target="_blank" rel="noopener">Герб Ветки — Leonid 2 и Andrew Pertsev, CC BY-SA 3.0 / Wikimedia Commons ↗</a></li>
           <li><a href="https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Stre%C5%A1yn.svg" target="_blank" rel="noopener">Герб Стрешина — M. M. Jelinskaja и Plaga med, CC BY 4.0 / Wikimedia Commons ↗</a></li>
